@@ -9,7 +9,10 @@ Comment,Designator,Footprint,LCSC,Quantity
 74AHCT1G125,U2,SOT-353_SC-70-5,C52953352,1
 CH217A,U4,SOT-23-6,C54973763,1
 CH32V203F8U6,U1,QFN-20-1EP_3x3mm_P0.4mm_EP1.65x1.65mm,C7570477,1
+I2C,J3,JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical,C545725,1
 ME6211C33M5,U5,SOT-23-5,C82942,1
+SWD,J1,JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical,C545725,1
+UART,J2,JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical,C545725,1
 USBLC6-2SC6,U3,SOT-23-6,C2827654,1
 USB_C_Receptacle_USB2.0_14P,J4,USB-C-SMD_TYPE-C-16PIN-2MD-073,C2765186,1
 Conn_01x04_Socket,J6,PinSocket_1x04_P2.54mm_Vertical,,1
@@ -20,6 +23,3 @@ Conn_01x04_Socket,J9,PinSocket_1x04_P2.54mm_Vertical,,1
 Conn_01x04_Socket,J7,PinSocket_1x04_P2.54mm_Vertical,,1
 Conn_01x04_Socket,J12,PinSocket_1x04_P2.54mm_Vertical,,1
 Conn_01x04_Socket,J8,PinSocket_1x04_P2.54mm_Vertical,,1
-UART,J2,PinHeader_1x04_P1.00mm_Vertical,,1
-SWD,J1,PinHeader_1x04_P1.00mm_Vertical,,1
-I2C,J3,PinHeader_1x04_P1.00mm_Vertical,,1

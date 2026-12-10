@@ -1167,6 +1167,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C7509546"
+			(at 182.88 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "e324ef5c-c9b3-4e7e-8599-34ef168f26b5")
 		)
@@ -1244,6 +1255,17 @@
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated"
 			(at 132.08 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C7509546"
+			(at 132.08 71.12 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1409,6 +1431,17 @@
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated"
 			(at 233.68 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C7509546"
+			(at 233.68 71.12 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1661,6 +1694,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C7509546"
+			(at 81.28 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "63948c27-8a5e-4183-86aa-fe0184a20ee4")
 		)
@@ -1896,6 +1940,17 @@
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated"
 			(at 259.08 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C7509546"
+			(at 259.08 71.12 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2306,6 +2361,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C7509546"
+			(at 106.68 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "5eb7a504-3c42-46a5-bb8b-0fe5f9d72b47")
 		)
@@ -2470,6 +2536,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C7509546"
+			(at 157.48 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "60db1f08-2da0-4958-b529-e76ac0388e07")
 		)
@@ -2625,6 +2702,17 @@
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated"
 			(at 208.28 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C7509546"
+			(at 208.28 71.12 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

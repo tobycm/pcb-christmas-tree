@@ -973,6 +973,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C5149201"
+			(at 127 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "2bd16828-cf87-430e-9d83-c66a0df16d18")
 		)

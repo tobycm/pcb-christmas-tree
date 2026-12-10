@@ -778,16 +778,16 @@
           "show": true
         },
         {
-          "group_by": true,
+          "group_by": false,
           "label": "Value",
           "name": "Value",
           "show": true
         },
         {
-          "group_by": true,
+          "group_by": false,
           "label": "DNP",
           "name": "${DNP}",
-          "show": true
+          "show": false
         },
         {
           "group_by": true,
@@ -805,13 +805,13 @@
           "group_by": true,
           "label": "Exclude from Simulation",
           "name": "${EXCLUDE_FROM_SIM}",
-          "show": true
+          "show": false
         },
         {
           "group_by": true,
           "label": "Exclude from Position Files",
           "name": "${EXCLUDE_FROM_POS_FILES}",
-          "show": true
+          "show": false
         },
         {
           "group_by": true,
@@ -823,7 +823,7 @@
           "group_by": false,
           "label": "Datasheet",
           "name": "Datasheet",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
@@ -838,10 +838,10 @@
           "show": false
         },
         {
-          "group_by": false,
+          "group_by": true,
           "label": "LCSC Part",
           "name": "LCSC Part",
-          "show": false
+          "show": true
         }
       ],
       "filter_string": "",
@@ -892,7 +892,7 @@
         "uuid": "19e3b06f-2496-4701-8264-757fc1640a6b"
       }
     ],
-    "used_designators": "#PWR1-44,#PWR124,C1-6,C16,C21,D1,FB1,H1-4,J1-12,NT1-3,R1-5,TP1-3,TS1-7,U1-5",
+    "used_designators": "#PWR1-46,#PWR124,C1-6,C16,C21,D1,FB1,H1-4,J1-14,NT1-3,R1-5,TP1-3,TS1-7,U1-5",
     "variants": []
   },
   "sheets": [
