@@ -26,41 +26,31 @@ A Christmas tree fixture made out of PCBs and some RGB leds! Powered by CH32V203
 
 | Description | Quantity | Part # | Unit price | Extended Price USD | Product Link |
 | :--- | :---: | :--- | :---: | :---: | :--- |
-| Lithium Battery SOT-23-6 Battery Management | 5 | HY2120-CB | 0.251 | 1.26 | https://www.lcsc.com/product-detail/C116509.html |
-| Battery Charging IC Battery Balancing IC Lithium-ion/Polymer VQFN-24-EP(4x4) | 2 | IP2326 | 0.6377 | 1.28 | https://www.lcsc.com/product-detail/C2832094.html |
-| N-Channel Array 20V 6A 1.5W Surface Mount SOT-23-6L | 10 | FS8205A | 0.058 | 0.58 | https://www.lcsc.com/product-detail/C908265.html |
-| 125mW 330Ω 150V Thick Film Resistor ±100ppm/°C ±1% 0805 Chip Resistor - Surface Mount RoHS | 100 | RC0805FR-07330RL | 0.0061 | 0.61 | https://www.lcsc.com/product-detail/C105878.html |
-| 22uF ±20% 25V Ceramic Capacitor X5R 0805 | 30 | CL21A226MAYNNNE | 0.1078 | 3.23 | https://www.lcsc.com/product-detail/C602037.html |
-| 10uF ±20% 10V Ceramic Capacitor X5R 0603 | 20 | CL10A106MP8NNNC | 0.0173 | 0.35 | https://www.lcsc.com/product-detail/C85713.html |
-| Step-down type 600kHz Adjustable 2.5A SOT-23-6 Voltage Regulators - DC DC Switching Regulators | 5 | TP6327GS6-A | 0.3619 | 1.81 | https://www.lcsc.com/product-detail/C2901328.html |
-| SMD-4P, 5.4x5mm LED Addressable, Specialty RoHS | 50 | SK6812 | 0.0726 | 3.63 | https://www.lcsc.com/product-detail/C5378720.html |
-| 125mW 2kΩ 150V Thin Film Resistor ±50ppm/°C ±0.1% 0805 Chip Resistor - Surface Mount RoHS | 10 | RT0805BRE072KL | 0.0443 | 0.44 | https://www.lcsc.com/product-detail/C706274.html |
-| 9.5A 2.2uH ±20% 15mΩ 10A Molded inductor SMD, 7x6.6mm Fixed Inductors RoHS | 10 | APH0630T2R2M | 0.0817 | 0.82 | https://www.lcsc.com/product-detail/C5349701.html |
-| RES 180kΩ ±1% 250mW 1206 | 50 | 1206W4F1803T5E | 0.0145 | 0.725 | https://www.lcsc.com/product-detail/C17923.html |
-| 5.1kΩ ±1% 100mW 0603 Thick Film Resistor | 100 | FRC0603F5101TS | 0.0015 | 0.15 | https://www.lcsc.com/product-detail/C2907044.html |
-| USB-C (USB TYPE-C) Receptacle Connector 16 Position Surface Mount, Right Angle | 20 | TYPE-C 16PIN 2MD(073) | 0.0718 | 1.44 | https://www.lcsc.com/product-detail/C2765186.html |
-| 100nF ±10% 50V Ceramic Capacitor X7R 0603 | 100 | CL10B104KB8NNNC | 0.0072 | 0.72 | https://www.lcsc.com/product-detail/C1591.html |
-| 56kΩ ±1% 100mW 0603 Thick Film Resistor | 100 | FRC0603F5602TS | 0.0018 | 0.18 | https://www.lcsc.com/product-detail/C2907053.html |
-| 100mW 10kΩ 75V Thick Film Resistor ±100ppm/°C ±1% 0603 Chip Resistor - Surface Mount RoHS | 100 | RC0603FR-0710KL | 0.0027 | 0.27 | https://www.lcsc.com/product-detail/C98220.html |
-| NTC Thermistor 100kΩ Surface Mount 0603 | 50 | CMFA104J3950HANT | 0.0165 | 0.83 | https://www.lcsc.com/product-detail/C338607.html |
-| 82kΩ ±1% 100mW 0603 Thick Film Resistor | 100 | FRC0603F8202TS | 0.0016 | 0.16 | https://www.lcsc.com/product-detail/C2907072.html |
-| Purple LED Indication - Discrete 0603 | 50 | XL-1608UVC-04 | 0.0122 | 0.61 | https://www.lcsc.com/product-detail/C7371898.html |
-| RISC-V 32 Bit 100MHz QFN-20-EP(3x3) Microcontrollers | 10 | CH572D | 0.312 | 3.12 | https://www.lcsc.com/product-detail/C46597863.html |
-| 8pF 50V Ceramic Capacitor NP0 0603 | 100 | CC0603CRNPO9BN8R0 | 0.0066 | 0.66 | https://www.lcsc.com/product-detail/C327316.html |
-| Slide Switch SPDT 2A @ 125V Through Hole, Right Angle Rectangular Columnar 12.7mm | 5 | SS12D10G6-WJ | 0.2314 | 1.16 | https://www.lcsc.com/product-detail/C7431059.html |
-| 100mW 0Ω 75V Thick Film Resistor ±400ppm/°C ±1% 0603 Chip Resistor - Surface Mount | 100 | FRC0603F0000TS | 0.0015 | 0.15 | https://www.lcsc.com/product-detail/C2906974.html |
-| Connector Header 2 position 2mm Pitch 2A Right Angle -25°C~+85°C | 20 | S2B-PH-K-S(LF)(SN) | 0.04 | 0.80 | https://www.lcsc.com/product-detail/C173752.html |
-| 74mΩ 2 SOT-583 OR Controllers, Ideal Diodes RoHS | 1 | LM66200DRLR | 0.4213 | 0.4213 | https://www.lcsc.com/product-detail/C3235556.html |
-| 4.7uF ±10% 10V Ceramic Capacitor X5R 0603 | 50 | CL10A475KP8NNNC | 0.0128 | 0.64 | https://www.lcsc.com/product-detail/C1705.html |
-| 4 480Mbps USB 2.0 QFN-16(3x3) Interface Controllers RoHS | 1 | CH334P | 0.4073 | 0.4073 | https://www.lcsc.com/product-detail/C5373042.html |
-| 300kΩ ±1% 250mW 1206 Thick Film Resistor | 100 | FRC1206F3003TS | 0.004 | 0.40 | https://www.lcsc.com/product-detail/C2933671.html |
-| LCSC Shipping | 1 | LCSC Shipping | 12.38 | 12.38 | https://www.lcsc.com/ |
-| PCB | 1 | PCB | 2 | 2.00 | https://jlcpcb.com/ |
-| Stencil | 1 | Stencil | 3.1 | 3.10 | https://jlcpcb.com/ |
-| JLCPCB Shipping | 1 | JLCPCB Shipping | 10.12 | 10.12 | https://jlcpcb.com/ |
-| 103040 LiPo batteries | 2 | 103040 | 3.97 | 7.94 | https://ydlbattery.com/en-ca/products/3-7v-1200mah-103040-lithium-polymer-ion-battery?variant=42093666959513 |
-| YDL Shipping | 1 | YDL Shipping | 6.98 | 6.98 | https://ydlbattery.com/en-ca |
-| | | **Total:** | | **69.37** | |
+| TTL Compatible CMOS 2V~5.5V 1 1 5ns@5V,15pF SOT-353 Buffers, Drivers, Receivers, Transceivers | 10 | 74AHCT1G125GW | 0.07 | 0.71 | https://www.lcsc.com/product-detail/C52953352.html |
+| RISC-V 32 Bit 144MHz QFN20_3X3mm Microcontrollers RoHS | 10 | CH32V203F8U6 | 0.51 | 5.08 | https://www.lcsc.com/product-detail/C7570477.html |
+| 470Ω ±1% 100mW 0603 Thick Film Resistor | 100 | 0603WAF4700T5E | 0.00 | 0.20 | https://www.lcsc.com/product-detail/C23179.html |
+| USB-C (USB TYPE-C) Receptacle Connector 16 Position Surface Mount, Right Angle | 40 | TYPE-C 16PIN 2MD(073) | 0.00 | 0.00 | https://www.lcsc.com/product-detail/C2765186.html |
+| 5.1kΩ ±1% 100mW 0603 Thick Film Resistor | 200 | FRC0603F5101TS | 0.00 | 0.00 | https://www.lcsc.com/product-detail/C2907044.html |
+| 12VC Clamp 6A Ipp ESD DIODE SOT-23-6 | 20 | USBLC6-2SC6 | 0.00 | 0.00 | https://www.lcsc.com/product-detail/C2827654.html |
+| 1 Active Low 2.7A Load Switch SOT-23-6 Power Distribution Switches, Load Drivers RoHS | 10 | CH217A | 0.10 | 1.00 | https://www.lcsc.com/product-detail/C54973763.html |
+| 22kΩ ±1% 100mW 0603 Thick Film Resistor | 100 | FRC0603F2202TS | 0.00 | 0.15 | https://www.lcsc.com/product-detail/C2907015.html |
+| 220Ω@100MHz 1 Line Ferrite Bead 0805 2A 45mΩ | 20 | BLM21PG221SN1D | 0.03 | 0.54 | https://www.lcsc.com/product-detail/C85840.html |
+| 10uF ±20% 25V Ceramic Capacitor X5R 0603 | 40 | CL10A106MA8NRNC | 0.03 | 1.13 | https://www.lcsc.com/product-detail/C96446.html |
+| 18.6VC Clamp 9.4A@8/20us Ipp ESD DIODE SOD-523 | 20 | ESD5Z5.0T1G | 0.03 | 0.67 | https://www.lcsc.com/product-detail/C82044.html |
+| 3.3V Positive Fixed SOT-23-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators RoHS | 10 | ME6211C33M5G-N | 0.05 | 0.55 | https://www.lcsc.com/product-detail/C82942.html |
+| SMD LED Addressable, Specialty RoHS | 500 | SK6812MINI-E | 0.05 | 25.20 | https://www.lcsc.com/product-detail/C5149201.html |
+| 100nF ±10% 50V Ceramic Capacitor X7R 0603 | 500 | CL10B104KB8NNNC | 0.01 | 2.80 | https://www.lcsc.com/product-detail/C1591.html |
+| Female Header 2.54mm Pitch Single Row Through Hole | 100 | DS1023-1x4SF11 | 0.04 | 3.75 | https://www.lcsc.com/product-detail/C7509546.html |
+| Pin Header 4 Position 2.54mm Pitch Single Row Through Hole, Right Angle -40°C~+105°C | 100 | PZ254R-11-04P | 0.03 | 3.23 | https://www.lcsc.com/product-detail/C492412.html |
+| Pin Header 4 Position 2.54mm Pitch Single Row Through Hole -55°C~+105°C | 100 | 2541WV-04P | 0.01 | 1.41 | https://www.lcsc.com/product-detail/C5383113.html |
+| Connector Header 4 position 1mm Pitch 1A Surface Mount,Vertical -25°C~+85°C | 10 | BM04B-NSHSS-TBT(LF)(SN) | 0.41 | 4.05 | https://www.lcsc.com/product-detail/C545725.html |
+| LCSC Shipping | 1 | | 11.83 | 11.83 | https://www.lcsc.com/ |
+| Base PCB | 1 | | 5.00 | 5.00 | https://jlcpcb.com/ |
+| Leaf PCB | 1 | | 15.00 | 15.00 | https://jlcpcb.com/ |
+| Stencil | 1 | | 3.00 | 3.00 | https://jlcpcb.com/ |
+| JLCPCB Shipping | 1 | | 13.00 | 13.00 | https://jlcpcb.com/ |
+| 10Pcs SH1.0 to Dupont Line Electronic Wire-2P/3P/4P/5P/6 Pin To 2.54mm Dupont Male/Female Wire Connector Color Cable | 1 | | 4.90 | 4.90 | https://www.aliexpress.com/item/1005007256393643.html |
+| | | **Total:** | | **103.20** | |
 
 ## End notes
 
