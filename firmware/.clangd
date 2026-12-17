@@ -1,0 +1,10 @@
+CompileFlags:
+  CompilationDatabase: out
+  Add:
+    - --target=riscv32-unknown-elf
+  Remove:
+    - -msmall-data-limit=*
+    - -fno-tree-loop-distribute-patterns
+    - -fmessage-length=*
+    - -flto
+    - -static-libgcc
