@@ -8,6 +8,9 @@
 int main(void) {
   SystemInit();
 
+  // wait 1s for swd debug if needed
+  Delay_Ms(1000);
+
   leds_init();
   touch_init();
   patterns_init();
